@@ -1,0 +1,124 @@
+[
+  {
+    "imdbID": "tt0111161",
+    "Title": "The Shawshank Redemption",
+    "Year": "1994",
+    "Poster": "//upload.wikimedia.org/wikipedia/en/8/81/ShawshankRedemptionMoviePoster.jpg",
+    "Plot": "Dois homens presos criam um vínculo ao longo de anos...",
+    "Director": "Frank Darabont",
+    "Actors": "Tim Robbins, Morgan Freeman",
+    "Type": "movie"
+  },
+  {
+    "imdbID": "tt0068646",
+    "Title": "The Godfather",
+    "Year": "1972",
+    "Poster": "//upload.wikimedia.org/wikipedia/pt/thumb/d/de/Godfather_1972.jpg/250px-Godfather_1972.jpg",
+    "Plot": "A história da família mafiosa Corleone...",
+    "Director": "Francis Ford Coppola",
+    "Actors": "Marlon Brando, Al Pacino",
+    "Type": "movie"
+  },
+  
+  {
+    "imdbID": "tt0120737",
+    "Title": "The Lord of the Rings: The Fellowship of the Ring",
+    "Year": "2001",
+    "Poster": "//upload.wikimedia.org/wikipedia/en/f/fb/Lord_Rings_Fellowship_Ring.jpg",
+    "Plot": "Um jovem hobbit inicia uma jornada para destruir o Anel do Poder.",
+    "Director": "Peter Jackson",
+    "Actors": "Elijah Wood, Ian McKellen",
+    "Type": "movie"
+  },
+  {
+    "imdbID": "tt0816692",
+    "Title": "Interstellar",
+    "Year": "2014",
+    "Poster": "https://upload.wikimedia.org/wikipedia/en/b/bc/Interstellar_film_poster.jpg",
+    "Plot": "Exploradores espaciais buscam um novo lar para a humanidade.",
+    "Director": "Christopher Nolan",
+    "Actors": "Matthew McConaughey, Anne Hathaway",
+    "Type": "movie"
+  },
+  {
+    "imdbID": "tt0071562",
+    "Title": "The Godfather: Part II",
+    "Year": "1974",
+    "Poster": "https://upload.wikimedia.org/wikipedia/en/0/03/Godfather_part_ii.jpg",
+    "Plot": "Continuando a saga da família Corleone...",
+    "Director": "Francis Ford Coppola",
+    "Actors": "Al Pacino, Robert De Niro",
+    "Type": "movie"
+  },
+  {
+    "imdbID": "tt0468569",
+    "Title": "The Dark Knight",
+    "Year": "2008",
+    "Poster": "//upload.wikimedia.org/wikipedia/en/thumb/1/1c/The_Dark_Knight_%282008_film%29.jpg/250px-The_Dark_Knight_%282008_film%29.jpg",
+    "Plot": "Batman enfrenta o caos causado pelo Coringa...",
+    "Director": "Christopher Nolan",
+    "Actors": "Christian Bale, Heath Ledger",
+    "Type": "movie"
+  },
+  {
+    "imdbID": "tt0050083",
+    "Title": "12 Angry Men",
+    "Year": "1957",
+    "Poster": "//upload.wikimedia.org/wikipedia/commons/thumb/b/b5/12_Angry_Men_%281957_film_poster%29.jpg/250px-12_Angry_Men_%281957_film_poster%29.jpg",
+    "Plot": "Doze jurados decidem o destino de um acusado de assassinato...",
+    "Director": "Sidney Lumet",
+    "Actors": "Henry Fonda, Lee J. Cobb",
+    "Type": "movie"
+  },
+  {
+    "imdbID": "tt0108052",
+    "Title": "Schindler's List",
+    "Year": "1993",
+    "Poster": "https://upload.wikimedia.org/wikipedia/en/3/38/Schindler%27s_List_movie.jpg",
+    "Plot": "A história real de Oskar Schindler e seu esforço para salvar judeus...",
+    "Director": "Steven Spielberg",
+    "Actors": "Liam Neeson, Ralph Fiennes",
+    "Type": "movie"
+  },
+  {
+    "imdbID": "tt0137523",
+    "Title": "Fight Club",
+    "Year": "1999",
+    "Poster": "https://upload.wikimedia.org/wikipedia/en/f/fc/Fight_Club_poster.jpg",
+    "Plot": "Um homem descontente cria um clube de luta secreto...",
+    "Director": "David Fincher",
+    "Actors": "Brad Pitt, Edward Norton",
+    "Type": "movie"
+  },
+  {
+    "imdbID": "tt0078748",
+  "Title": "Alien",
+  "Year": "1979",
+  "Poster": "//upload.wikimedia.org/wikipedia/pt/thumb/6/62/Alien_filme.jpg/250px-Alien_filme.jpg",
+  "Plot": "A tripulação de uma nave espacial encontra uma forma de vida mortal em um planeta distante.",
+  "Director": "Ridley Scott",
+  "Actors": "Sigourney Weaver, Tom Skerritt, John Hurt",
+  "Type": "movie"
+  },
+  {
+  "imdbID": "tt1396484",
+  "Title": "It",
+  "Year": "2017",
+  "Poster": "//upload.wikimedia.org/wikipedia/pt/thumb/8/82/It_2017.jpg/250px-It_2017.jpg",
+  "Plot": "Um grupo de crianças enfrenta uma entidade maligna que assume a forma de um palhaço aterrorizante.",
+  "Director": "Andy Muschietti",
+  "Actors": "Bill Skarsgård, Jaeden Martell, Finn Wolfhard",
+  "Type": "movie"
+},
+
+{
+  "imdbID": "tt1517268",
+  "Title": "Barbie",
+  "Year": "2023",
+  "Poster": "//upload.wikimedia.org/wikipedia/pt/thumb/8/82/Barbie_%282023%29.jpg/250px-Barbie_%282023%29.jpg",
+  "Plot": "Barbie embarca em uma aventura no mundo real quando começa a questionar sua existência na Barbie Land.",
+  "Director": "Greta Gerwig",
+  "Actors": "Margot Robbie, Ryan Gosling, America Ferrera",
+  "Type": "movie"
+}
+]
